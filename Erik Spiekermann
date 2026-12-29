@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Erik Spiekermann</title>
+
+	<style>
+	.citation{
+		font-family: 'Franklin Gothic Medium',;
+		font-size: 4rem;
+		color: red;
+	}
+		
+	</style>
+
+</head>
+
+<body>
+
+	<div class="citation">
+		<div class="quote">"You are what you are seen to be."</div>
+	
+    <img src="deer.jpg" alt="">
+
+</body>
+</html>
