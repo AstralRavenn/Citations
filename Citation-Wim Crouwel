@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Grid - Page 2</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* PAGE */
+        .page {
+            width: 100%;
+            min-height: 100vh;
+            position: relative;
+            overflow: hidden;
+            border: 4px solid #333;
+            background-color: white;
+
+            /* GRILLE TURQUOISE */
+            background-image:
+                linear-gradient(
+                    to right,
+                    #00dede 1px,
+                    transparent 1px
+                ),
+                linear-gradient(
+                    to bottom,
+                    #00dede 1px,
+                    transparent 1px
+                );
+
+            background-size: 77px 68px;
+            background-position: 72px 62px;
+            background-repeat: repeat;
+        }
+
+        /* DEUXIEME LIGNE DE LA GRILLE */
+        .page::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+
+            background-image:
+                linear-gradient(
+                    to right,
+                    transparent 0px,
+                    transparent 6px,
+                    #00dede 6px,
+                    #00dede 7px,
+                    transparent 7px
+                ),
+                linear-gradient(
+                    to bottom,
+                    transparent 0px,
+                    transparent 6px,
+                    #00dede 6px,
+                    #00dede 7px,
+                    transparent 7px
+                );
+
+            background-size: 77px 68px;
+            background-position: 72px 62px;
+            pointer-events: none;
+        }
+
+        /* CADRE VIOLET */
+        .frame {
+            position: absolute;
+            top: 6%;
+            left: 4.5%;
+            width: 91%;
+            height: 88%;
+            border: 1px solid #d52bd5;
+        }
+
+        /* STYLE GENERAL DES TEXTES */
+        h1, h2, p {
+            position: absolute;
+            font-weight: 900;
+            color: black;
+            z-index: 2;
+        }
+
+        /* THE */
+        .the {
+            top: 7%;
+            left: 7%;
+            font-size: clamp(55px, 7.2vw, 85px);
+            letter-spacing: 5px;
+            background: #ccc;
+            line-height: 1;
+        }
+
+        /* GRID */
+        .grid {
+            top: 15%;
+            left: 34%;
+            font-size: clamp(55px, 7.2vw, 85px);
+            letter-spacing: 5px;
+            background: #ccc;
+            line-height: 1;
+        }
+
+        /* PHRASE PRINCIPALE */
+        .intro {
+            top: 25.5%;
+            left: 7%;
+            width: 86%;
+            font-size: clamp(25px, 4.4vw, 54px);
+            white-space: nowrap;
+            background: #ccc;
+            line-height: 1.15;
+        }
+
+        /* TEXTE A GAUCHE */
+        .left-text {
+            top: 39%;
+            left: 6.5%;
+            width: 20.5%;
+            height: 28%;
+            padding: 3px 0;
+            background: #ccc;
+            font-size: clamp(22px, 3vw, 36px);
+            line-height: 1.4;
+        }
+
+        /* TEXTE A DROITE */
+        .right-text {
+            top: 55.5%;
+            left: 33.5%;
+            width: 14%;
+            min-height: 11%;
+            background: #ccc;
+            font-size: clamp(18px, 2.3vw, 27px);
+            line-height: 1.2;
+        }
+
+        /* GRANDE PHRASE DU BAS */
+        .bottom-text {
+            top: 71.5%;
+            left: 20%;
+            width: 60%;
+            text-align: center;
+            font-size: clamp(32px, 4.8vw, 57px);
+            line-height: 1.2;
+        }
+
+        .bottom-text span {
+            background: #ccc;
+            box-decoration-break: clone;
+            -webkit-box-decoration-break: clone;
+            padding: 0 3px;
+        }
+
+        /* SIGNATURE */
+        .signature {
+            position: absolute;
+            top: 91%;
+            right: 4.5%;
+            font-size: clamp(16px, 2vw, 24px);
+            font-weight: 900;
+            background: #ccc;
+            z-index: 2;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <main class="page">
+
+        <div class="frame"></div>
+
+        <h1 class="the">THE</h1>
+
+        <h1 class="grid">GRID</h1>
+
+        <h2 class="intro">
+            is like the line on a football field.
+        </h2>
+
+        <p class="left-text">
+            You can<br>
+            play a great<br><br>
+            game in the<br><br>
+            grid...
+        </p>
+
+        <p class="right-text">
+            or a lousy<br>
+            game.
+        </p>
+
+        <h2 class="bottom-text">
+            <span>but the goal is to play<br>
+            a really fine game.</span>
+        </h2>
+
+        <p class="signature">
+            Wim Crouwel
+        </p>
+
+    </main>
+
+</body>
+</html>
+
+
+
+
